@@ -20,7 +20,7 @@ const siteConfig: SiteConfig = {
   type: "salon", // "restaurant" | "cafe" | "salon"
   name: "Glow Studio Salon",
   tagline: "Sharp cuts, classic shaves & men's grooming in DHA",
-  url: "https://glow-studio-salon.vercel.app",
+  url: "https://demo-salon-omega.vercel.app",
   locality: "DHA Phase 5, Karachi",
 
   colors: {
