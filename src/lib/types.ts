@@ -175,7 +175,7 @@ export type SiteConfig = {
     booking: boolean;
   };
 
-  /** Show "Website by CRK Solutions" in the footer. */
+  /** Show "Website by CRK Solutions — 0339 2766707" (links to CRK WhatsApp) in the footer. */
   credit: boolean;
   /** Shown in the footer for demo sites, e.g. "Demo website. This business is fictional." */
   demoNotice?: string;
